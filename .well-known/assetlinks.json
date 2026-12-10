@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.belcantocoach.app",
+        "sha256_cert_fingerprints": ["2E:05:ED:E6:FC:D4:74:FA:D3:85:17:B7:28:C2:9C:D0:31:74:10:17:19:14:7D:6F:A2:B9:96:D7:2D:7D:CA:8D"]
+      }
+    }]
